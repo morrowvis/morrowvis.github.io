@@ -585,10 +585,12 @@ const CREDITS = [
       ["bincode", "https://github.com/bincode-org/bincode", "Disk cache entries"],
       ["sevenz-rust2", "https://github.com/hasenbanck/sevenz-rust", "Installing dependencies from 7z downloads"],
       ["lzma-rust2", "https://github.com/hasenbanck/lzma-rust2", "Installing dependencies from 7z downloads"],
-      ["ciborium", "https://github.com/enarx/ciborium", "Disk cache: Morrowind world (CBOR)"]
+      ["ciborium", "https://github.com/enarx/ciborium", "Disk cache: Morrowind world (CBOR)"],
+      ["mlua", "https://github.com/mlua-rs/mlua", "Lua scripts carried by mods"]
     ]},
     { category: "Resources", items: [
       ["Bevy's bevy_solari", "https://github.com/bevyengine/bevy/tree/main/crates/bevy_solari", "Solari path-traced lighting, ported (MIT OR Apache-2.0)"],
+      ["Lua 5.4 (PUC-Rio)", "https://www.lua.org/", "The scripting language, built into the app (MIT License)"],
       ["NVIDIA Streamline", "https://github.com/NVIDIA-RTX/Streamline", "DLSS, Ray Reconstruction, Frame Generation and Reflex"],
       ["Bevy's dlss_wgpu", "https://github.com/bevyengine/dlss_wgpu", "How DLSS is recorded into wgpu's own command stream"],
       ["takram three-geospatial clouds", "https://github.com/takram-design-engineering/three-geospatial/tree/main/packages/clouds"],
