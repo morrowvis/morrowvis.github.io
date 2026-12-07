@@ -623,7 +623,7 @@ const CREDITS = [
     ]},
     { category: "Dependencies (optional downloads, not included)", items: [
       ["Additional Scrap Cars by EdgeUK90", "https://www.nexusmods.com/fallout4/mods/42723", "FPS car model"],
-      ["Fallout: The Frontier", "https://www.nexusmods.com/newvegas/mods/68009", "FPS car engine, tyre, wind and suspension sounds"],
+      ["New Vegas Drivables", "https://www.nexusmods.com/newvegas/mods/100007", "FPS car engine, exhaust, tyre, wind, door and suspension sounds"],
       ["Tamriel_Data", "https://www.nexusmods.com/morrowind/mods/44537", "Hoom model and animation"],
       ["Combat Sounds Overhaul", "https://www.nexusmods.com/morrowind/mods/53859", "FPS weapon swings"],
       ["Impact Sounds", "https://www.nexusmods.com/morrowind/mods/52747", "Footsteps, FPS impacts by material and weapon draws"],
