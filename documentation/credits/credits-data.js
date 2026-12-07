@@ -532,7 +532,7 @@ const CREDITS = [
     ["Water Fountain", "https://www.fab.com/listings/ca1ca322-d262-4473-ada4-cc7f18dd4a74"]
   ]},
 
-  ...inGroup("Vvardenworks", [
+  ...inGroup("Rust Apps", [
     { category: "Greatness7's Libraries", items: [
       ["tes3", "https://github.com/Greatness7/tes3"],
       ["tes3conv", "https://github.com/Greatness7/tes3conv"],
@@ -541,7 +541,7 @@ const CREDITS = [
     ]},
     { category: "Rust Crates", items: [
       ["egui / eframe", "https://github.com/emilk/egui", "User interface"],
-      ["egui_extras", "https://github.com/emilk/egui/tree/main/crates/egui_extras", "SVG map icons"],
+      ["egui_extras", "https://github.com/emilk/egui/tree/main/crates/egui_extras", "SVG icons and tables"],
       ["wgpu", "https://github.com/gfx-rs/wgpu", "GPU rendering"],
       ["ash", "https://github.com/ash-rs/ash", "Vulkan through NVIDIA Streamline (DLSS)"],
       ["naga", "https://github.com/gfx-rs/wgpu/tree/trunk/naga", "Shader compilation"],
@@ -562,13 +562,14 @@ const CREDITS = [
       ["midly", "https://github.com/negamartin/midly", "MIDI reading"],
       ["image", "https://github.com/image-rs/image", "PNG, TGA and BMP decoding"],
       ["image_dds", "https://github.com/ScanMountGoat/image_dds", "DDS decoding (BC1-7 and other formats)"],
+      ["intel_tex_2", "https://github.com/gwihlidal/intel-tex-rs-2", "BC1 texture compression for generated distant land"],
       ["resvg", "https://github.com/linebender/resvg", "SVG rendering"],
       ["flate2", "https://github.com/rust-lang/flate2-rs", "Compression"],
       ["lz4_flex", "https://github.com/PSeitz/lz4_flex", "Skyrim Special Edition archives (LZ4), disk cache"],
       ["md-5", "https://github.com/RustCrypto/hashes", "Datasmith import (mesh checksums)"],
-      ["windows", "https://github.com/microsoft/windows-rs", "Media Foundation: Skyrim's .xwm sounds"],
+      ["windows / windows-sys", "https://github.com/microsoft/windows-rs", "Media Foundation (.xwm audio), DXGI memory budget and Windows APIs"],
       ["serde", "https://serde.rs/", "Serialisation"],
-      ["serde_json", "https://github.com/serde-rs/json", "Scene descriptions for Cycles renders"],
+      ["serde_json", "https://github.com/serde-rs/json", "Exports, MCP, API data and Cycles scene descriptions"],
       ["toml", "https://github.com/toml-rs/toml", "Settings files"],
       ["bytemuck", "https://github.com/Lokathor/bytemuck", "GPU buffer data"],
       ["hashbrown", "https://github.com/rust-lang/hashbrown", "Copying meshes into exported NIFs"],
@@ -581,12 +582,16 @@ const CREDITS = [
       ["notify", "https://github.com/notify-rs/notify", "Reloading models saved while shown"],
       ["puffin", "https://github.com/EmbarkStudios/puffin", "Profiler"],
       ["wgpu-profiler", "https://github.com/Wumpf/wgpu-profiler", "GPU time per render pass"],
-      ["pollster", "https://github.com/zesterer/pollster", "Tests"],
+      ["pollster", "https://github.com/zesterer/pollster", "Off-thread GPU initialisation, headless rendering and tests"],
       ["bincode", "https://github.com/bincode-org/bincode", "Disk cache entries"],
-      ["sevenz-rust2", "https://github.com/hasenbanck/sevenz-rust", "Installing dependencies from 7z downloads"],
-      ["lzma-rust2", "https://github.com/hasenbanck/lzma-rust2", "Installing dependencies from 7z downloads"],
+      ["sevenz-rust2", "https://github.com/hasenbanck/sevenz-rust", "Extracting 7z mod archives and dependencies"],
+      ["lzma-rust2", "https://github.com/hasenbanck/lzma-rust2", "LZMA decompression for 7z archives"],
       ["ciborium", "https://github.com/enarx/ciborium", "Disk cache: Morrowind world (CBOR)"],
-      ["mlua", "https://github.com/mlua-rs/mlua", "Lua scripts carried by mods"]
+      ["mlua", "https://github.com/mlua-rs/mlua", "Lua scripts carried by mods"],
+      ["RustPython", "https://github.com/RustPython/RustPython", "Embedded Python scripting in Construction Set"],
+      ["roxmltree", "https://github.com/RazrFalcon/roxmltree", "FOMOD XML installer parsing in Mod Manager"],
+      ["libloading", "https://github.com/nagisa/rust_libloading", "Dynamic library loading (USVFS in Mod Manager)"],
+      ["url", "https://github.com/servo/rust-url", "Parsing nxm:// and Nexus links in Mod Manager"]
     ]},
     { category: "Resources", items: [
       ["Bevy's bevy_solari", "https://github.com/bevyengine/bevy/tree/main/crates/bevy_solari", "Solari path-traced lighting, ported (MIT OR Apache-2.0)"],
@@ -611,7 +616,10 @@ const CREDITS = [
       ["YARG", "https://github.com/YARC-Official/YARG"],
       ["spttools", "https://github.com/anahuj/spttools"],
       ["ByroRedux", "https://github.com/matiaszanolli/ByroRedux"],
-      ["FaceGenBaseLibrary (Singular Inversions)", "https://github.com/SingularInversions/FaceGenBaseLibrary"]
+      ["FaceGenBaseLibrary (Singular Inversions)", "https://github.com/SingularInversions/FaceGenBaseLibrary"],
+      ["Mod Organizer 2", "https://github.com/ModOrganizer2/modorganizer", "Drop-in instance/profile compatibility in Mod Manager and modlist discovery"],
+      ["USVFS", "https://github.com/ModOrganizer2/usvfs", "Virtual filesystem used by Mod Manager when launching games"],
+      ["Model Context Protocol (MCP)", "https://modelcontextprotocol.io/", "Local automation and agent bridge across Vvardenworks, Construction Set and Mod Manager"]
     ]},
     { category: "Dependencies (optional downloads, not included)", items: [
       ["Additional Scrap Cars by EdgeUK90", "https://www.nexusmods.com/fallout4/mods/42723", "FPS car model"],
