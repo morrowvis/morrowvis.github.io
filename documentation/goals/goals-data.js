@@ -30,7 +30,7 @@ const GOALS_SECTIONS = [
   },
   {
     title: "Vvardenworks",
-    seeAlso: 'See <a href="https://github.com/morrowvis/Vvardenworks">Vvardenworks</a> on GitHub.',
+    seeAlso: 'See <a href="https://github.com/morrowvis/vvardenworks">Vvardenworks</a> on GitHub.',
     items: [
       "Develop a robust, accurate framework for targeted cell JSON exports with a basis in Blender scene graph translation first and foremost.",
       "Ensure accuracy of NIF representation with some tweaks to ensure better graphical results.",
