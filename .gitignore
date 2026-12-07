@@ -9,3 +9,8 @@ desktop.ini
 # Editor
 .vscode/
 *.swp
+
+# Local private workspace (not published to GitHub Pages)
+\!Working/
+CLAUDE.md
+*.lnk
