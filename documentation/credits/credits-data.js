@@ -532,14 +532,14 @@ const CREDITS = [
     ["Water Fountain", "https://www.fab.com/listings/ca1ca322-d262-4473-ada4-cc7f18dd4a74"]
   ]},
 
-  ...inGroup("Rust Apps", [
-    { category: "Greatness7's Libraries", items: [
+  ...inGroup("Rust", [
+    { category: "Greatness7", items: [
       ["tes3", "https://github.com/Greatness7/tes3"],
       ["tes3conv", "https://github.com/Greatness7/tes3conv"],
       ["merge_to_master", "https://github.com/Greatness7/merge_to_master"],
-      ["MGE XE", "https://github.com/Greatness7/MGE-XE", "Distant land: reading it, and its built-in generator (the distantland crates)"]
+      ["MGE XE", "https://github.com/Greatness7/MGE-XE", "Distant land reading and generation"]
     ]},
-    { category: "Rust Crates", items: [
+    { category: "Crates", items: [
       ["egui / eframe", "https://github.com/emilk/egui", "User interface"],
       ["egui_extras", "https://github.com/emilk/egui/tree/main/crates/egui_extras", "SVG icons and tables"],
       ["wgpu", "https://github.com/gfx-rs/wgpu", "GPU rendering"],
