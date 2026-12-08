@@ -600,8 +600,9 @@ const CREDITS = [
       ["Bevy's dlss_wgpu", "https://github.com/bevyengine/dlss_wgpu", "How DLSS is recorded into wgpu's own command stream"],
       ["takram three-geospatial clouds", "https://github.com/takram-design-engineering/three-geospatial/tree/main/packages/clouds"],
       ["Freesound community (Pixabay)", "https://pixabay.com/users/freesound_community-46691455/"],
-      ["Inter by Rasmus Andersson", "https://github.com/rsms/inter", "HUD text (SIL Open Font License)"],
-      ["Pelagiad by Isak Larborn", "https://www.nexusmods.com/morrowind/mods/46854", "Morrowind's in-game text, from TrueType fonts for OpenMW (SIL Open Font License)"],
+      ["Inter", "https://github.com/rsms/inter", "HUD text"],
+      ["Balmora", "https://www.nexusmods.com/morrowind/mods/57343", "Morrowind in-game text"],
+      ["Pelagiad", "https://www.nexusmods.com/morrowind/mods/46854", "Morrowind in-game text"],
       ["Map Icons - MWSE by Spammer", "https://www.nexusmods.com/morrowind/mods/53966", "Door map icon rules"],
       ["Games' own map icons (Bethesda Softworks)", "https://bethesda.net/", "Oblivion, Skyrim, Fallout 3, New Vegas and Fallout 4 map icon sets, collected from UESP and Elder Scrolls and Fallout wikis"]
     ]},
