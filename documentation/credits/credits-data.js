@@ -602,7 +602,14 @@ const CREDITS = [
       ["RustPython", "https://github.com/RustPython/RustPython", "Construction Set scripting with rustpython-vm, rustpython-stdlib and rustpython-pylib"],
       ["roxmltree", "https://github.com/RazrFalcon/roxmltree", "FOMOD XML installer parsing in Mod Manager"],
       ["libloading", "https://github.com/nagisa/rust_libloading", "Dynamic library loading (USVFS in Mod Manager)"],
-      ["url", "https://github.com/servo/rust-url", "Parsing nxm:// and Nexus links in Mod Manager"]
+      ["url", "https://github.com/servo/rust-url", "Parsing nxm:// and Nexus links in Mod Manager"],
+      ["memmap2", "https://github.com/RazrFalcon/memmap2-rs", "Memory-mapped plugin and archive reading in Construction Set"],
+      ["png", "https://github.com/image-rs/image-png", "PNG encoding and icon decoding"],
+      ["winresource", "https://github.com/mxre/winres", "Windows executable icons and version metadata"],
+      ["jiff", "https://github.com/BurntSushi/jiff", "Date and time handling in Construction Set Companion"],
+      ["sha2", "https://github.com/RustCrypto/hashes", "SHA-256 hashing in Construction Set Companion"],
+      ["fastrand", "https://github.com/smol-rs/fastrand", "Fast random number generation in Construction Set Companion"],
+      ["tempfile", "https://github.com/Stebalien/tempfile", "Temporary staging directories in Construction Set Companion"]
     ]},
     { category: "Resources", items: [
       ["Bevy's bevy_solari", "https://github.com/bevyengine/bevy/tree/main/crates/bevy_solari", "Solari path-traced lighting, ported (MIT OR Apache-2.0)"],
@@ -628,6 +635,20 @@ const CREDITS = [
       ["UESP", "https://en.uesp.net/wiki/Morrowind:Daedric_Shrines", "Morrowind shrine names and world references"],
       ["Steam Audio", "https://github.com/ValveSoftware/steam-audio"],
       ["OAAB-Modding.github.io", "https://github.com/OAAB-Modding/OAAB-Modding.github.io", "Morrowind object library and tileset picker"],
+      ["symbios-ground", "https://github.com/TheJanusStream/symbios-ground", "Hydraulic and thermal erosion comparison"],
+      ["terrain-generator by fabio-t", "https://github.com/fabio-t/terrain-generator", "Terrain generation and river routing comparison"],
+      ["fastlem", "https://github.com/TadaTeruki/fastlem", "Landscape evolution reference"],
+      ["HighMap", "https://github.com/ottolink-dev/HighMap", "Height field research"],
+      ["Hydraulic Erosion by Sebastian Lague", "https://github.com/SebLague/Hydraulic-Erosion", "Droplet erosion reference"],
+      ["Epic Games Landscape Materials", "https://dev.epicgames.com/documentation/en-us/unreal-engine/landscape-materials-in-unreal-engine", "Layer weights and terrain painting reference"],
+      ["Epic Games Landscape Splines", "https://dev.epicgames.com/documentation/en-us/unreal-engine/landscape-splines-in-unreal-engine", "Path grading and falloff reference"],
+      ["USGS, landscape of Kauaʻi", "https://www.usgs.gov/news/volcano-watch-you-can-see-history-landscape-kauai", "Island topography reference"],
+      ["Nerthus", "https://github.com/danemadsen/nerthus", "Procedural terrain research"],
+      ["Red Blob Games, Making maps with noise functions", "https://www.redblobgames.com/maps/terrain-from-noise/", "Height fields and biome variation"],
+      ["Red Blob Games, Mapgen4", "https://www.redblobgames.com/maps/mapgen4/", "Coasts, rainfall and drainage reference"],
+      ["symbios-tensor", "https://github.com/TheJanusStream/symbios-tensor", "Terrain-aware street layout research"],
+      ["Chen et al., Interactive Procedural Street Modeling", "https://www.peterwonka.net/Publications/pdfs/2008.SG.Chen.InteractiveProceduralStreetModeling.pdf", "Street direction and layout research"],
+      ["Parish and Müller, Procedural Modeling of Cities", "https://people.eecs.berkeley.edu/~sequin/CS285/PAPERS/Parish_Muller01.pdf", "Road networks and lot subdivision research"],
       ["Cloud Lab by lovisdotio", "https://github.com/lovisdotio/cloud-lab", "Cloud detail and light scattering comparison"],
       ["SunshineClouds2 by Bonkahe", "https://github.com/Bonkahe/SunshineClouds2", "Spacing of cloud samples towards the sun"],
       ["Oz: The Great and Volumetric", "https://fpsunflower.github.io/ckulla/data/oz_volumes.pdf", "Approximation of multiple scattering"],
@@ -644,7 +665,8 @@ const CREDITS = [
       ["FaceGenBaseLibrary (Singular Inversions)", "https://github.com/SingularInversions/FaceGenBaseLibrary"],
       ["Mod Organizer 2", "https://github.com/ModOrganizer2/modorganizer", "Drop-in instance/profile compatibility in Mod Manager and modlist discovery"],
       ["USVFS", "https://github.com/ModOrganizer2/usvfs", "Virtual filesystem used by Mod Manager when launching games"],
-      ["Model Context Protocol (MCP)", "https://modelcontextprotocol.io/", "Local automation and agent bridge across Vvardenworks, Construction Set and Mod Manager"]
+      ["Model Context Protocol (MCP)", "https://modelcontextprotocol.io/", "Local automation and agent bridge across Vvardenworks, Construction Set and Mod Manager"],
+      ["JSON Canvas", "https://jsoncanvas.org/", "Open .canvas file format used by the Design Canvas and Mod Planner"]
     ]},
     { category: "Dependencies (optional downloads, not included)", items: [
       ["Additional Scrap Cars by EdgeUK90", "https://www.nexusmods.com/fallout4/mods/42723", "FPS car model"],
