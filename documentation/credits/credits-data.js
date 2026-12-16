@@ -578,7 +578,7 @@ const CREDITS = [
       ["windows / windows-sys", "https://github.com/microsoft/windows-rs", "Media Foundation (.xwm audio), DXGI memory budget and Windows APIs"],
       ["serde", "https://serde.rs/", "Serialisation"],
       ["serde_json", "https://github.com/serde-rs/json", "Exports, MCP, API data and Cycles scene descriptions"],
-      ["toml", "https://github.com/toml-rs/toml", "Settings and Morrowind object catalogs"],
+      ["toml", "https://github.com/toml-rs/toml", "Settings and Morrowind object catalogues"],
       ["bytemuck", "https://github.com/Lokathor/bytemuck", "GPU buffer data"],
       ["hashbrown", "https://github.com/rust-lang/hashbrown", "Copying meshes into exported NIFs"],
       ["rkyv", "https://github.com/rkyv/rkyv", "Reading MGE XE's atlas records"],
