@@ -610,7 +610,8 @@ const CREDITS = [
       ["jiff", "https://github.com/BurntSushi/jiff", "Date and time handling in Construction Set Companion"],
       ["sha2", "https://github.com/RustCrypto/hashes", "SHA-256 hashing in Construction Set Companion"],
       ["fastrand", "https://github.com/smol-rs/fastrand", "Fast random number generation in Construction Set Companion"],
-      ["tempfile", "https://github.com/Stebalien/tempfile", "Temporary staging directories in Construction Set Companion"]
+      ["tempfile", "https://github.com/Stebalien/tempfile", "Temporary staging directories in Construction Set Companion"],
+      ["arboard", "https://github.com/1Password/arboard", "Cross-window OS clipboard copy-paste in Construction Set"]
     ]},
     { category: "Resources", items: [
       ["Bevy's bevy_solari", "https://github.com/bevyengine/bevy/tree/main/crates/bevy_solari", "Solari path-traced lighting, ported (MIT OR Apache-2.0)"],
