@@ -543,6 +543,7 @@ const CREDITS = [
       ["egui / eframe", "https://github.com/emilk/egui", "User interface"],
       ["egui-wgpu", "https://github.com/emilk/egui/tree/main/crates/egui-wgpu", "Rendering the interface with wgpu"],
       ["egui_extras", "https://github.com/emilk/egui/tree/main/crates/egui_extras", "SVG icons and tables"],
+      ["egui_kittest", "https://github.com/emilk/egui/tree/main/crates/egui_kittest", "Headless UI testing and layout checks"],
       ["wgpu", "https://github.com/gfx-rs/wgpu", "GPU rendering"],
       ["ash", "https://github.com/ash-rs/ash", "Vulkan through NVIDIA Streamline (DLSS)"],
       ["naga", "https://github.com/gfx-rs/wgpu/tree/trunk/naga", "Shader compilation"],
