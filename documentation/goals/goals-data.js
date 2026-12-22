@@ -61,6 +61,7 @@ const GOALS_SECTIONS = [
       "Put the tools a job needs into one fast, offline-first environment instead of splitting work across fragile hand-offs.",
       "Automate repetitive conversions, exports, and setup through consistent CLI, scripting, and MCP interfaces while keeping human direction in control.",
       "Verify tools against real game engines, host programs, and live renders rather than guesswork.",
+      "Advance procgen in new and exciting ways."
     ]
   },
   {
