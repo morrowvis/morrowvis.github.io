@@ -136,7 +136,7 @@ const RUST_TOOLS_CREDITS = [
     ["Model Context Protocol (MCP)", "https://modelcontextprotocol.io/", "Local automation and agent bridge across Vvardenworks, Construction Set and Mod Manager"],
     ["JSON Canvas", "https://jsoncanvas.org/", "Open .canvas file format used by the Design Canvas and Mod Planner"]
   ]},
-  { category: "Dependencies (optional downloads, not included)", items: [
+  { category: "Dependencies", subtitle: "Optional downloads, not included.", items: [
     ["Additional Scrap Cars by EdgeUK90", "https://www.nexusmods.com/fallout4/mods/42723", "FPS car model"],
     ["New Vegas Drivables", "https://www.nexusmods.com/newvegas/mods/100007", "FPS car engine, exhaust, tyre, wind, door and suspension sounds"],
     ["Tamriel_Data", "https://www.nexusmods.com/morrowind/mods/44537", "Hoom model and animation"],

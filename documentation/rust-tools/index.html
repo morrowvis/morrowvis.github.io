@@ -165,6 +165,13 @@
                 addHeadingAnchor(heading, slug);
                 section.appendChild(heading);
 
+                if (block.subtitle) {
+                    const sub = document.createElement('p');
+                    sub.className = 'see-also';
+                    sub.textContent = block.subtitle;
+                    section.appendChild(sub);
+                }
+
                 sidebarTree.push({ label: block.category, id: slug });
 
                 const grid = document.createElement('div');
