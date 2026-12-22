@@ -1,21 +1,32 @@
 const GOALS_MAIN = [
-  "Showcase Morrowind mods in a new light, using UE5 for visualisation and exploration.",
-  "Continually develop the project long term.",
-  "Push technical boundaries with few compromises on rendering Morrowind worlds in their entirety.",
-  "Integrate mods such as adventures and dungeons which can be explored separately.",
-  "Focus on immersive experiences with intentional exploration paths.",
-  "Implement commentary nodes that provide a guided experience and receive direct input from mod authors.",
-  "Implement concepts from mods that were omitted due to technical limitations or otherwise.",
-  "Showcase bonus mods outside the constraints of the modlist which have significance in Morrowind's modding history.",
-  "Bring increased accessibility and exposure to modded cells.",
-  "Develop the crepuscular ray plugin to enhance atmosphere.",
-  "Make changes where appropriate to improve visuals.",
-  "Act as a proof of concept for what's possible with this approach.",
-  "Keep the workflow straightforward and elegant to allow continual expansion.",
-  "Develop systems also applicable to architectural visualisations.",
-  "Be a driving part of a wider vision about immersive digital spaces."
+  "Build creative tools on one shared Rust foundation (vv-crates) so improvements carry across every app.",
+  "Keep the apps feeding into each other, from mod management and editing to live exploration, rendering, and Unreal Engine export.",
+  "Put the tools a job needs into one fast, offline-first environment instead of splitting work across fragile hand-offs.",
+  "Automate repetitive conversions, exports, and setup through consistent CLI, scripting, and MCP interfaces while keeping human direction in control.",
+  "Verify tools against real game engines, host programs, and live renders rather than guesswork.",
+  "Enable one person to build, maintain, and direct projects at a scale that would be impossible by hand alone."
 ];
 const GOALS_SECTIONS = [
+  {
+    title: "Morrowvis Exhibition",
+    items: [
+      "Showcase Morrowind mods in a new light through Morrowvis Exhibition, a packaged UE5 explorable world with no modlist required.",
+      "Continually develop the project long term.",
+      "Push technical boundaries with few compromises on rendering Morrowind worlds in their entirety.",
+      "Integrate mods such as adventures and dungeons which can be explored separately.",
+      "Focus on immersive experiences with intentional exploration paths.",
+      "Implement commentary nodes that provide a guided experience and receive direct input from mod authors.",
+      "Implement concepts from mods that were omitted due to technical limitations or otherwise.",
+      "Showcase bonus mods outside the constraints of the modlist which have significance in Morrowind's modding history.",
+      "Bring increased accessibility and exposure to modded cells.",
+      "Develop the crepuscular ray plugin to enhance atmosphere.",
+      "Make changes where appropriate to improve visuals.",
+      "Act as a proof of concept for what's possible with this approach.",
+      "Keep the workflow straightforward and elegant to allow continual expansion.",
+      "Develop systems also applicable to architectural visualisations.",
+      "Be a driving part of a wider vision about immersive digital spaces."
+    ]
+  },
   {
     title: "Why Morrowind",
     items: [
@@ -44,7 +55,7 @@ const GOALS_SECTIONS = [
       "Support and simplify switching between modlists for comparisons.",
       "Maximise the use of Distant Land and LODs as a foundation for maps, overviews and orthographics.",
       "Develop a fleshed out sandbox with meaningful interactions between systems.",
-      "Provide a lightweight alternative to morrowvis, especially for lower end hardware.",
+      "Provide a lightweight alternative to Morrowvis Exhibition, especially for lower end hardware.",
       "Achieve fast load times, easy streaming and optimised performance, at least at medium settings.",
       "Allow easy modlist review, particularly for additions or updates along with easy integrated Distant Land generation for every game.",
       "Achieve stability throughout every game.",

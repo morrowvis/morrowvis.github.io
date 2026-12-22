@@ -1,13 +1,13 @@
 const ROADMAP_PROJECTS = [
   {
-    slug: "morrowvis-windows-build",
-    name: "Morrowvis UE5 Windows Build",
-    switcherName: "Morrowvis UE5 Windows Build",
+    slug: "morrowvis-exhibition",
+    name: "Morrowvis Exhibition",
+    switcherName: "Morrowvis Exhibition",
     groups: [
       {
         title: "Deliverables",
         items: [
-          "Public release of morrowvis executable",
+          "Public release of Morrowvis Exhibition executable",
           "Rendered and edited videos"
         ]
       },
@@ -83,7 +83,7 @@ const ROADMAP_PROJECTS = [
     name: "Vvardenworks",
     groups: [
       {
-        title: "Devlierables",
+        title: "Deliverables",
         items: [
           "Builds for Windows and Linux",
           "Source code"

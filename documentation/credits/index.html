@@ -19,7 +19,7 @@
 
     <section class="credits-hero">
         <div class="container">
-            <h1>Credits</h1>
+            <h1 id="creditsPageTitle">Credits</h1>
         </div>
     </section>
 
@@ -29,7 +29,7 @@
             <div class="doc-main">
                 <div id="creditsRoot"></div>
 
-                <section class="credits-section">
+                <section class="credits-section" id="creditsFooterSection">
                     <h2 class="credits-group-title" id="elder-scrolls-iii-morrowind">The Elder Scrolls III: Morrowind</h2>
                     <p>Vanilla assets used are the property of Bethesda.</p>
 
@@ -43,7 +43,10 @@
                 </section>
             </div>
             </div>
-            <aside class="doc-sidebar" id="creditsSidebarMount"></aside>
+            <aside class="doc-sidebar" id="creditsSidebar">
+                <div id="creditsTabSwitcher"></div>
+                <div id="creditsSidebarMount"></div>
+            </aside>
         </div>
     </section>
 
@@ -57,6 +60,33 @@
         (function () {
             const root = document.getElementById('creditsRoot');
             const thanksList = document.getElementById('thanksList');
+            const footerSection = document.getElementById('creditsFooterSection');
+            const pageTitle = document.getElementById('creditsPageTitle');
+
+            const CREDIT_TABS = [
+                { slug: 'credits', label: 'Credits', blocks: CREDITS, showFooter: true },
+                { slug: 'rust-tools', label: 'Rust Tools', blocks: RUST_TOOLS_CREDITS, showFooter: false }
+            ];
+            const params = new URLSearchParams(window.location.search);
+            const requestedTab = params.get('tab');
+            const activeTab = CREDIT_TABS.find(function (t) { return t.slug === requestedTab; }) || CREDIT_TABS[0];
+            const activeBlocks = activeTab.blocks;
+
+            if (pageTitle) pageTitle.textContent = activeTab.label;
+            if (footerSection) footerSection.hidden = !activeTab.showFooter;
+
+            renderDocSidebarSwitcher(
+                document.getElementById('creditsTabSwitcher'),
+                'Section',
+                CREDIT_TABS.map(function (t) { return { value: t.slug, label: t.label }; }),
+                activeTab.slug,
+                function (value) {
+                    const nextUrl = value === CREDIT_TABS[0].slug
+                        ? window.location.pathname
+                        : window.location.pathname + '?tab=' + encodeURIComponent(value);
+                    window.location.href = nextUrl;
+                }
+            );
 
             // Generic external-link icon, used for any host without its own logo.
             const ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>';
@@ -130,7 +160,7 @@
 
             // Panel order, resolved up front so each one knows its place in the sweep.
             const panelKeys = [];
-            CREDITS.forEach(function (block) {
+            activeBlocks.forEach(function (block) {
                 const k = block.group || block.category;
                 if (panelKeys.indexOf(k) === -1) panelKeys.push(k);
             });
@@ -170,7 +200,7 @@
             let currentTopKey = null;
             const sidebarTree = [];
 
-            CREDITS.forEach(function (block) {
+            activeBlocks.forEach(function (block) {
                 const topKey = block.group || block.category;
                 if (topKey !== currentTopKey) {
                     currentTopKey = topKey;
@@ -240,25 +270,27 @@
                 currentPanel.appendChild(section);
             });
 
-            // Static headings (not generated from CREDITS) need the anchor added by hand.
-            ['elder-scrolls-iii-morrowind', 'special-thanks'].forEach(function (id) {
-                const el = document.getElementById(id);
-                if (el) addHeadingAnchor(el, id);
-            });
+            if (activeTab.showFooter) {
+                // Static headings (not generated from CREDITS) need the anchor added by hand.
+                ['elder-scrolls-iii-morrowind', 'special-thanks'].forEach(function (id) {
+                    const el = document.getElementById(id);
+                    if (el) addHeadingAnchor(el, id);
+                });
 
-            sidebarTree.push({ label: 'The Elder Scrolls III: Morrowind', id: 'elder-scrolls-iii-morrowind' });
-            sidebarTree.push({ label: 'Special Thanks', id: 'special-thanks' });
+                sidebarTree.push({ label: 'The Elder Scrolls III: Morrowind', id: 'elder-scrolls-iii-morrowind' });
+                sidebarTree.push({ label: 'Special Thanks', id: 'special-thanks' });
+
+                SPECIAL_THANKS.forEach(function ([name, url]) {
+                    const a = document.createElement('a');
+                    a.href = url;
+                    a.target = '_blank';
+                    a.rel = 'noopener noreferrer';
+                    a.textContent = name;
+                    thanksList.appendChild(a);
+                });
+            }
 
             renderDocSidebar(document.getElementById('creditsSidebarMount'), sidebarTree);
-
-            SPECIAL_THANKS.forEach(function ([name, url]) {
-                const a = document.createElement('a');
-                a.href = url;
-                a.target = '_blank';
-                a.rel = 'noopener noreferrer';
-                a.textContent = name;
-                thanksList.appendChild(a);
-            });
         })();
     </script>
 </body>

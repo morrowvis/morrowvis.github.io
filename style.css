@@ -215,18 +215,14 @@ a:hover {
      :not(.dropdown-toggle) on the border - these selectors outrank the rule
                         that clears the Documentation underline. */
 body[data-page="home"] .navbar:not(.scrolled) .nav-links > li > a:hover,
-body[data-page="ue5"] .navbar:not(.scrolled) .nav-links > li > a:hover,
-body[data-page="ue5"] .navbar:not(.scrolled) .nav-links > li > a.active,
-body[data-page="vvardenworks"] .navbar:not(.scrolled) .nav-links > li > a:hover,
-body[data-page="vvardenworks"] .navbar:not(.scrolled) .nav-links > li > a.active {
+body[data-page="downloads"] .navbar:not(.scrolled) .nav-links > li > a:hover,
+body[data-page="downloads"] .navbar:not(.scrolled) .nav-links > li > a.active {
     color: #000000;
 }
 
 body[data-page="home"] .navbar:not(.scrolled) .nav-links > li > a:hover:not(.dropdown-toggle),
-body[data-page="ue5"] .navbar:not(.scrolled) .nav-links > li > a:hover:not(.dropdown-toggle),
-body[data-page="ue5"] .navbar:not(.scrolled) .nav-links > li > a.active:not(.dropdown-toggle),
-body[data-page="vvardenworks"] .navbar:not(.scrolled) .nav-links > li > a:hover:not(.dropdown-toggle),
-body[data-page="vvardenworks"] .navbar:not(.scrolled) .nav-links > li > a.active:not(.dropdown-toggle) {
+body[data-page="downloads"] .navbar:not(.scrolled) .nav-links > li > a:hover:not(.dropdown-toggle),
+body[data-page="downloads"] .navbar:not(.scrolled) .nav-links > li > a.active:not(.dropdown-toggle) {
     border-bottom-color: #000000;
 }
 
@@ -540,6 +536,10 @@ body[data-page="vvardenworks"] .navbar:not(.scrolled) .nav-links > li > a.active
     margin-top: var(--spacing-lg);
 }
 
+.download-grid--2x2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
 .download-card {
     background-color: var(--accent-surface-subtle);
     border: 2px solid var(--border-color);
@@ -550,6 +550,29 @@ body[data-page="vvardenworks"] .navbar:not(.scrolled) .nav-links > li > a.active
     grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
     gap: var(--spacing-lg);
     align-items: start;
+}
+
+.download-card--vertical {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+    align-items: stretch;
+}
+
+.download-card--vertical .download-main {
+    height: auto;
+}
+
+.download-card--vertical .download-facts {
+    padding-left: 0;
+    padding-top: var(--spacing-md);
+    border-left: none;
+    border-top: 1px solid var(--border-color);
+}
+
+.download-card--vertical .download-btn {
+    margin-top: auto;
+    align-self: flex-start;
 }
 
 .download-main {
@@ -955,10 +978,8 @@ footer .container p:last-child {
        (The border needs no reset: 'border-bottom: none' above kills the style,
        so the black border-colour can't render anyway.) */
     body[data-page="home"] .navbar:not(.scrolled) .nav-links > li > a:hover,
-    body[data-page="ue5"] .navbar:not(.scrolled) .nav-links > li > a:hover,
-    body[data-page="ue5"] .navbar:not(.scrolled) .nav-links > li > a.active,
-    body[data-page="vvardenworks"] .navbar:not(.scrolled) .nav-links > li > a:hover,
-    body[data-page="vvardenworks"] .navbar:not(.scrolled) .nav-links > li > a.active {
+    body[data-page="downloads"] .navbar:not(.scrolled) .nav-links > li > a:hover,
+    body[data-page="downloads"] .navbar:not(.scrolled) .nav-links > li > a.active {
         color: var(--gold-accent);
     }
 

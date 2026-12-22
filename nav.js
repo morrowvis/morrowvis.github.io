@@ -14,8 +14,7 @@
             '<div class="container">' +
                 '<div class="logo"><h1><a href="' + HOME_HREF + '">MWV</a></h1></div>' +
                 '<ul class="nav-links" id="navLinks">' +
-                    '<li><a href="' + BASE + 'ue5" data-page="ue5">UE5</a></li>' +
-                    '<li><a href="' + BASE + 'vvardenworks" data-page="vvardenworks">Vvardenworks</a></li>' +
+                    '<li><a href="' + BASE + 'downloads" data-page="downloads">Downloads</a></li>' +
                     '<li class="has-dropdown">' +
                         '<a href="' + BASE + 'documentation/" class="dropdown-toggle" data-page="documentation">Documentation <i class="fa fa-caret-down"></i></a>' +
                         '<ul class="dropdown-menu">' +

@@ -530,16 +530,17 @@ const CREDITS = [
     ["Water Starter VFX Pack", "https://www.fab.com/listings/46d257ab-a51f-4ffe-b268-21339973b512"],
     ["Icicles Pack & Ice Shaders", "https://www.fab.com/listings/ff21c895-a517-4960-98c3-284a7f0c4cff"],
     ["Water Fountain", "https://www.fab.com/listings/ca1ca322-d262-4473-ada4-cc7f18dd4a74"]
-  ]},
+  ]}
+];
 
-  ...inGroup("Rust", [
-    { category: "Greatness7", items: [
-      ["tes3", "https://github.com/Greatness7/tes3"],
-      ["tes3conv", "https://github.com/Greatness7/tes3conv"],
-      ["merge_to_master", "https://github.com/Greatness7/merge_to_master"],
-      ["MGE XE", "https://github.com/Greatness7/MGE-XE", "Distant land reading and generation"]
-    ]},
-    { category: "Crates", items: [
+const RUST_TOOLS_CREDITS = [
+  { category: "Greatness7", items: [
+    ["tes3", "https://github.com/Greatness7/tes3"],
+    ["tes3conv", "https://github.com/Greatness7/tes3conv"],
+    ["merge_to_master", "https://github.com/Greatness7/merge_to_master"],
+    ["MGE XE", "https://github.com/Greatness7/MGE-XE", "Distant land reading and generation"]
+  ]},
+  { category: "Open Source Libraries", items: [
       ["egui / eframe", "https://github.com/emilk/egui", "User interface"],
       ["egui-wgpu", "https://github.com/emilk/egui/tree/main/crates/egui-wgpu", "Rendering the interface with wgpu"],
       ["egui_extras", "https://github.com/emilk/egui/tree/main/crates/egui_extras", "SVG icons and tables"],
@@ -565,10 +566,6 @@ const CREDITS = [
       ["gilrs", "https://gitlab.com/gilrs-project/gilrs", "Game controllers"],
       ["rodio", "https://github.com/RustAudio/rodio", "3D sound"],
       ["midly", "https://github.com/negamartin/midly", "MIDI reading"],
-      ["Symphonia", "https://github.com/pdeljanov/Symphonia", "Audio decoding (Upgrade Chart Audio)"],
-      ["flacenc", "https://github.com/yotarok/flacenc-rs", "FLAC encoding (Upgrade Chart Audio)"],
-      ["realfft", "https://github.com/HEnquist/realfft", "Aligning chart audio with the library's (Upgrade Chart Audio)"],
-      ["rubato", "https://github.com/HEnquist/rubato", "Audio resampling (Upgrade Chart Audio)"],
       ["image", "https://github.com/image-rs/image", "PNG, TGA and BMP decoding"],
       ["image_dds", "https://github.com/ScanMountGoat/image_dds", "DDS decoding (BC1-7 and other formats)"],
       ["intel_tex_2", "https://github.com/gwihlidal/intel-tex-rs-2", "BC1 texture compression for generated distant land"],
@@ -681,7 +678,6 @@ const CREDITS = [
       ["True Storms Special Edition - Thunder Rain and Weather Redone by fadingsignal", "https://www.nexusmods.com/skyrimspecialedition/mods/2472", "Rain, thunder, wind and dust storm sounds in every game"],
       ["True Storms Wasteland Edition by fadingsignal", "https://www.nexusmods.com/fallout4/mods/4472", "Rain, thunder, wind and dust storm sounds in every game"]
     ]}
-  ])
 ];
 
 const SPECIAL_THANKS = [
