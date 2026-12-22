@@ -62,17 +62,6 @@ const GOALS_SECTIONS = [
       "Explore the possibilities of Rust and build a foundation for other projects.",
     ]
   },
-
-  {
-    title: "Pipeline",
-    items: [
-      "Maximise speed, accuracy, and ease of use when setting up UE5 levels from Morrowind's exported scene graph data.",
-      "Simplify the architecture of scenes by translating NIF hierarchies into a more standard Unreal structure.",
-      "Develop all-in-one buttons that set up complete worlds and interior cell levels.",
-      "Make full use of the capabilities of targeted exports.",
-      "Enable custom behaviours and placements that extend past Morrowind's own limitations."
-    ]
-  },
   {
     title: "Morrowind Modlist (See Credits)",
     items: [

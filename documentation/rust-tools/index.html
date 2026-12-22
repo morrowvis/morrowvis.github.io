@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rust Tools - Morrowvis</title>
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Morrowvis">
+    <meta property="og:title" content="Rust Tools">
+    <meta property="og:url" content="https://morrowvis.com/documentation/rust-tools/">
+    <meta property="og:image" content="https://morrowvis.com/images/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="../../style.css">
+    <link rel="icon" type="image/svg+xml" href="../../images/favicon.svg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body data-page="rust-tools">
+    <div id="navbarMount"></div>
+
+    <section class="credits-hero">
+        <div class="container">
+            <h1>Rust Tools</h1>
+        </div>
+    </section>
+
+    <section class="doc-content" style="padding-top: 0;">
+        <div class="container doc-layout doc-layout--wide">
+            <div class="doc-main-wrap">
+            <div class="doc-main">
+                <div id="rustToolsRoot"></div>
+            </div>
+            </div>
+            <aside class="doc-sidebar" id="rustToolsSidebarMount"></aside>
+        </div>
+    </section>
+
+    <div id="footerMount"></div>
+
+    <script>window.SITE_BASE = '../../';</script>
+    <script src="../../nav.js"></script>
+    <script src="../doc-sidebar.js"></script>
+    <script src="rust-tools-data.js"></script>
+    <script>
+        (function () {
+            const root = document.getElementById('rustToolsRoot');
+
+            const ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>';
+
+            const LOGO_BASE = (window.SITE_BASE || '') + 'images/logos/';
+            const HOST_LOGOS = [
+                { test: /(^|\.)nexusmods\.com$/, file: 'nexus.svg' },
+                { test: /(^|\.)fab\.com$/, file: 'fab.svg' },
+                { test: /(^|\.)patreon\.com$/, file: 'patreon.svg' },
+                { test: /(^|\.)bandcamp\.com$/, file: 'bandcamp.svg' },
+                { test: /(^|\.)github\.com$/, file: 'github.svg' },
+                { test: /^morrowind-modding\.github\.io$/, file: 'morrowind-modding-wiki.png' }
+            ];
+
+            function iconFor(url) {
+                let host;
+                try {
+                    host = new URL(url, location.href).hostname.toLowerCase();
+                } catch (e) {
+                    return ICON;
+                }
+                const hit = HOST_LOGOS.find(function (l) { return l.test.test(host); });
+                if (!hit) return ICON;
+                return '<img class="credit-logo" src="' + LOGO_BASE + hit.file + '" alt="" loading="lazy">';
+            }
+
+            function renderCard(item) {
+                const [name, url, note] = item;
+                const a = document.createElement('a');
+                a.className = 'credit-card';
+                a.href = url;
+                a.target = '_blank';
+                a.rel = 'noopener noreferrer';
+                a.innerHTML =
+                    '<span class="credit-icon">' + iconFor(url) + '</span>' +
+                    '<span class="credit-text">' +
+                        '<span class="credit-name">' + name + '</span>' +
+                        (note ? '<span class="credit-note-inline">' + note + '</span>' : '') +
+                    '</span>';
+                return a;
+            }
+
+            const HUE_START = 50;
+            const HUE_SWEEP = 180;
+            const TINT_SAT_TOP = 0.82;
+            const TINT_SAT = 0.46;
+            const TINT_VAL_TOP = 0.58;
+            const TINT_VAL = 0.42;
+            const TINT_ALPHA = 0.16;
+            const TINT_BORDER_ALPHA = 0.26;
+            const FADE_LEFT = 0.25;
+            const FADE_START = '30%';
+            const FADE_STRENGTH = 0.65;
+
+            function hsvToRgb(h, s, v) {
+                const c = v * s;
+                const x = c * (1 - Math.abs(((h / 60) % 2) - 1));
+                const m = v - c;
+                let rgb;
+                if (h < 60) rgb = [c, x, 0];
+                else if (h < 120) rgb = [x, c, 0];
+                else if (h < 180) rgb = [0, c, x];
+                else if (h < 240) rgb = [0, x, c];
+                else if (h < 300) rgb = [x, 0, c];
+                else rgb = [c, 0, x];
+                return rgb.map(function (n) { return Math.round((n + m) * 255); });
+            }
+
+            const panelKeys = [];
+            RUST_TOOLS_CREDITS.forEach(function (block) {
+                const k = block.group || block.category;
+                if (panelKeys.indexOf(k) === -1) panelKeys.push(k);
+            });
+
+            function colourAt(t) {
+                const hue = (HUE_START - t * HUE_SWEEP + 360) % 360;
+                const sat = TINT_SAT_TOP + (TINT_SAT - TINT_SAT_TOP) * t;
+                const val = TINT_VAL_TOP + (TINT_VAL - TINT_VAL_TOP) * t;
+                return hsvToRgb(hue, sat, val);
+            }
+
+            function tintPanel(el, index) {
+                const n = panelKeys.length;
+                const top = colourAt(index / n);
+                const bottom = colourAt((index + 1) / n);
+                const mid = colourAt((index + 0.5) / n);
+                const edge = mid.map(function (c) { return Math.min(255, Math.round(c * 1.16)); });
+                el.style.backgroundImage =
+                    'linear-gradient(90deg, rgba(0, 0, 0, ' + FADE_LEFT + ') 0%' +
+                    ', rgba(0, 0, 0, ' + FADE_LEFT + ') ' + FADE_START +
+                    ', rgba(0, 0, 0, ' + FADE_STRENGTH + ') 100%),' +
+                    ' linear-gradient(180deg,' +
+                    ' rgba(' + top.join(', ') + ', ' + TINT_ALPHA + '),' +
+                    ' rgba(' + bottom.join(', ') + ', ' + TINT_ALPHA + '))';
+                const edgeColor = 'rgba(' + edge.join(', ') + ', ' + TINT_BORDER_ALPHA + ')';
+                el.style.setProperty('--panel-edge', edgeColor);
+                el.style.borderColor = edgeColor;
+            }
+
+            let currentPanel = null;
+            let currentTopKey = null;
+            const sidebarTree = [];
+
+            RUST_TOOLS_CREDITS.forEach(function (block) {
+                const topKey = block.group || block.category;
+                if (topKey !== currentTopKey) {
+                    currentTopKey = topKey;
+                    currentPanel = document.createElement('div');
+                    currentPanel.className = 'credits-panel';
+                    tintPanel(currentPanel, panelKeys.indexOf(topKey));
+                    root.appendChild(currentPanel);
+                }
+
+                const slug = docSlugify(block.category);
+                const section = document.createElement('section');
+                section.className = 'credits-section';
+
+                const heading = document.createElement('h2');
+                heading.className = 'credits-group-title';
+                heading.textContent = block.category;
+                addHeadingAnchor(heading, slug);
+                section.appendChild(heading);
+
+                sidebarTree.push({ label: block.category, id: slug });
+
+                const grid = document.createElement('div');
+                grid.className = 'credit-grid';
+                block.items.forEach(function (item) {
+                    grid.appendChild(renderCard(item));
+                });
+                section.appendChild(grid);
+
+                if (block.note) {
+                    const note = document.createElement('div');
+                    note.className = 'doc-hint credits-block-note';
+                    const p = document.createElement('p');
+                    p.textContent = block.note;
+                    note.appendChild(p);
+                    section.appendChild(note);
+                }
+
+                currentPanel.appendChild(section);
+            });
+
+            renderDocSidebar(document.getElementById('rustToolsSidebarMount'), sidebarTree);
+        })();
+    </script>
+</body>
+</html>

@@ -5,7 +5,7 @@
 (function () {
     const BASE = window.SITE_BASE || '';
     const PAGE = document.body.dataset.page || '';
-    const DOC_PAGES = ['documentation', 'goals', 'roadmap', 'credits', 'modlists', 'disclosures'];
+    const DOC_PAGES = ['documentation', 'goals', 'roadmap', 'credits', 'rust-tools', 'modlists', 'disclosures'];
 
     const HOME_HREF = BASE === '' ? './' : BASE;
 
@@ -21,6 +21,7 @@
                             '<li><a href="' + BASE + 'documentation/goals/" data-page="goals">Goals</a></li>' +
                             '<li><a href="' + BASE + 'documentation/roadmap/" data-page="roadmap">Roadmap</a></li>' +
                             '<li><a href="' + BASE + 'documentation/credits/" data-page="credits">Credits</a></li>' +
+                            '<li><a href="' + BASE + 'documentation/rust-tools/" data-page="rust-tools">Rust Tools</a></li>' +
                             '<li><a href="' + BASE + 'documentation/modlists/" data-page="modlists">Modlists</a></li>' +
                             '<li><a href="' + BASE + 'documentation/disclosures/" data-page="disclosures">Disclosures</a></li>' +
                         '</ul>' +

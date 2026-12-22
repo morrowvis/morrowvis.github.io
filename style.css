@@ -1342,6 +1342,10 @@ footer .container p:last-child {
     border-color: rgba(138, 58, 142, 0.7);
 }
 
+.doc-nav-card--rust-tools {
+    border-color: rgba(104, 72, 140, 0.7);
+}
+
 .doc-nav-card--disclosures {
     border-color: rgba(160, 160, 160, 0.26);
 }
