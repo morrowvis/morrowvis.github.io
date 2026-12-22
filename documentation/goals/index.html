@@ -52,16 +52,20 @@
                 return ul;
             }
 
+            const mainId = docSlugify(GOALS_MAIN_TITLE);
             const overviewWrap = document.createElement('div');
-            overviewWrap.id = 'overview';
-            overviewWrap.style.scrollMarginTop = '110px';
             if (GOALS_COLOR_PANEL) {
                 overviewWrap.className = 'credits-panel panel-blue';
             }
+            const mainHeading = document.createElement('h3');
+            mainHeading.textContent = GOALS_MAIN_TITLE;
+            mainHeading.style.marginTop = '0';
+            addHeadingAnchor(mainHeading, mainId);
+            overviewWrap.appendChild(mainHeading);
             overviewWrap.appendChild(makeList(GOALS_MAIN, 'goal-list'));
             root.appendChild(overviewWrap);
 
-            const sidebarTree = [{ label: 'Morrowvis Ecosystem', id: 'overview' }];
+            const sidebarTree = [{ label: GOALS_MAIN_TITLE, id: mainId }];
 
             GOALS_SECTIONS.forEach(function (section) {
                 const id = docSlugify(section.title);
