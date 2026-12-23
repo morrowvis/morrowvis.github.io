@@ -56,7 +56,7 @@ const GOALS_SECTIONS = [
   {
     title: "Morrowvis Ecosystem",
     items: [
-      "Build creative tools on one shared Rust foundation (vv-crates) so improvements carry across every app.",
+      "Build creative tools on one shared Rust foundation so improvements carry across every app.",
       "Focus on optimisation, load speeds and ease of use.",
       "Keep the apps feeding into each other, from mod management and editing to live exploration, rendering, and Unreal Engine export.",
       "Put the tools a job needs into one fast, offline-first environment instead of splitting work across fragile hand-offs.",
