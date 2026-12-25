@@ -87,6 +87,7 @@ const RUST_TOOLS_CREDITS = [
     ["takram three-geospatial clouds", "https://github.com/takram-design-engineering/three-geospatial/tree/main/packages/clouds", "Cloud shader adapted to WGSL and four original textures by Shota Matsuda (MIT)"],
     ["Secrets of the Crystal City", "https://www.nexusmods.com/morrowind/mods/51932", "Guitar model and textures in the local build"],
     ["Freesound community (Pixabay)", "https://pixabay.com/users/freesound_community-46691455/"],
+    ["harrisonlace (Freesound)", "https://freesound.org/people/harrisonlace/sounds/886465/", "Bullet fly-by and ricochet sound effects (CC0)"],
     ["Inter", "https://github.com/rsms/inter", "HUD text"],
     ["Balmora", "https://www.nexusmods.com/morrowind/mods/57343", "Morrowind in-game text"],
     ["Pelagiad", "https://www.nexusmods.com/morrowind/mods/46854", "Morrowind in-game text"],
