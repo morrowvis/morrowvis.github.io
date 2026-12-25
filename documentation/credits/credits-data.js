@@ -260,6 +260,9 @@ const CREDITS = [
     { category: "Solstheim, Isinifier Plains Region", items: [
       ["The Patchwork Airship - Fleshing out a vanilla quest", "https://www.nexusmods.com/morrowind/mods/53133"]
     ]},
+    { category: "Telvanni Isles", items: [
+      ["Rocky Telvanni Isles - Tamriel Rebuilt", "https://www.nexusmods.com/morrowind/mods/61424"]
+    ]},
     { category: "West Gash Region", items: [
       ["The Stonewood pass reworked", "https://www.nexusmods.com/morrowind/mods/49464"],
       ["The Haunted Tavern of the West Gash", "https://www.nexusmods.com/morrowind/mods/22286"],
