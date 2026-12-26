@@ -271,7 +271,8 @@ const CREDITS = [
       ["Salothran Beacon", "https://www.nexusmods.com/morrowind/mods/52253"],
       ["Bal Amayn - A Player Museum Stronghold", "https://www.nexusmods.com/morrowind/mods/56158"],
       ["Dwemer Legacy Reforged - Arkngthunch-Sturdumz", "https://www.nexusmods.com/morrowind/mods/54807"],
-      ["Immersive Drulene Falen's Hut", "https://www.nexusmods.com/morrowind/mods/49623"]
+      ["Immersive Drulene Falen's Hut", "https://www.nexusmods.com/morrowind/mods/49623"],
+      ["Mandas Manor Ruin", "https://www.nexusmods.com/morrowind/mods/61345"]
     ]},
     { category: "Multiple Regions", items: [
       ["Daedric Shrine Overhaul FULL", "https://www.nexusmods.com/morrowind/mods/54679"],
