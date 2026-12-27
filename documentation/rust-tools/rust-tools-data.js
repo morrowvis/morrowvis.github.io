@@ -48,6 +48,7 @@ const RUST_TOOLS_CREDITS = [
     ["toml", "https://github.com/toml-rs/toml", "Settings and Morrowind object catalogues"],
     ["bytemuck", "https://github.com/Lokathor/bytemuck", "GPU buffer data"],
     ["hashbrown", "https://github.com/rust-lang/hashbrown", "Copying meshes into exported NIFs"],
+    ["rustc-hash", "https://github.com/rust-lang/rustc-hash", "Fast hashing for plugin merging and caches"],
     ["rkyv", "https://github.com/rkyv/rkyv", "Reading MGE XE's atlas records"],
     ["AccessKit", "https://github.com/AccessKit/accesskit", "Accessibility"],
     ["oxipng", "https://github.com/shssoichiro/oxipng", "Gallery thumbnail compression"],
