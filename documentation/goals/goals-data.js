@@ -23,6 +23,7 @@ const GOALS_SECTIONS = [
       "Impressive, diverse modded worlds that can be meaningfully transformed.",
       "One of the most compelling settings to work with.",
       "Permission friendly, cathedral aligned modding scene.",
+      "Huge amount of creativity and passion put into mods.",
       "Unique low poly art style that is complemented by UE5 lighting.",
       "Modded areas have taken on their own identity in terms of design and realisation, separate from official depictions.",
       "Mods add a layer of detailed world building that is unique to Morrowind.",
