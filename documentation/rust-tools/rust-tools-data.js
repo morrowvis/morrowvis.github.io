@@ -73,6 +73,7 @@ const RUST_TOOLS_CREDITS = [
     ["url", "https://github.com/servo/rust-url", "Parsing nxm:// and Nexus links in Mod Manager"],
     ["memmap2", "https://github.com/RazrFalcon/memmap2-rs", "Memory-mapped plugin and archive reading in Construction Set"],
     ["png", "https://github.com/image-rs/image-png", "PNG encoding and icon decoding"],
+    ["half", "https://github.com/VoidStarKat/half-rs", "Half-precision (f16) float encoding for OpenEXR exports"],
     ["winresource", "https://github.com/mxre/winres", "Windows executable icons and version metadata"],
     ["jiff", "https://github.com/BurntSushi/jiff", "Date and time handling in Construction Set Companion"],
     ["sha2", "https://github.com/RustCrypto/hashes", "SHA-256 hashing in Construction Set Companion"],
