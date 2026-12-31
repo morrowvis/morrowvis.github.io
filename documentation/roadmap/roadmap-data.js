@@ -1,13 +1,13 @@
 const ROADMAP_PROJECTS = [
   {
     slug: "morrowvis-exhibition",
-    name: "Morrowvis Exhibition",
-    switcherName: "Morrowvis Exhibition",
+    name: "Morrowind Exhibition",
+    switcherName: "Morrowind Exhibition",
     groups: [
       {
         title: "Deliverables",
         items: [
-          "Public release of Morrowvis Exhibition executable",
+          "Public release of Morrowind Exhibition executable",
           "Rendered and edited videos"
         ]
       },

@@ -1,6 +1,6 @@
-const GOALS_MAIN_TITLE = "Morrowvis Exhibition";
+const GOALS_MAIN_TITLE = "Morrowind Exhibition";
 const GOALS_MAIN = [
-  "Showcase Morrowind mods in a new light through Morrowvis Exhibition, a packaged UE5 explorable world with no modlist required.",
+  "Showcase Morrowind mods in a new light through Morrowind Exhibition, a packaged UE5 explorable world with no modlist required.",
   "Continually develop the project long term.",
   "Push technical boundaries with few compromises on rendering Morrowind worlds in their entirety.",
   "Integrate mods such as adventures and dungeons which can be explored separately.",
@@ -47,7 +47,7 @@ const GOALS_SECTIONS = [
       "Support and simplify switching between modlists for comparisons.",
       "Maximise the use of Distant Land and LODs as a foundation for maps, overviews and orthographics.",
       "Develop a fleshed out sandbox with meaningful interactions between systems.",
-      "Provide a lightweight alternative to Morrowvis Exhibition, especially for lower end hardware.",
+      "Provide a lightweight alternative to Morrowind Exhibition, especially for lower end hardware.",
       "Achieve fast load times, easy streaming and optimised performance, at least at medium settings.",
       "Allow easy modlist review, particularly for additions or updates along with easy integrated Distant Land generation for every game.",
       "Achieve stability throughout every game.",
