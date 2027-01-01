@@ -540,6 +540,21 @@ body[data-page="downloads"] .navbar:not(.scrolled) .nav-links > li > a.active:no
     grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
+.download-grid--2x2 .download-card--vertical {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-row: span 3;
+    grid-template-rows: subgrid;
+    row-gap: var(--spacing-md);
+    align-items: stretch;
+}
+
+.download-grid--2x2 .download-card--vertical .download-btn {
+    margin-top: 0;
+    align-self: end;
+    justify-self: start;
+}
+
 .download-card {
     background-color: var(--accent-surface-subtle);
     border: 2px solid var(--border-color);
@@ -1045,6 +1060,18 @@ footer .container p:last-child {
     .download-grid,
     .utility-grid {
         grid-template-columns: 1fr;
+    }
+
+    .download-grid--2x2 .download-card--vertical {
+        display: flex;
+        flex-direction: column;
+        grid-row: auto;
+        grid-template-rows: none;
+    }
+
+    .download-grid--2x2 .download-card--vertical .download-btn {
+        margin-top: auto;
+        align-self: flex-start;
     }
 
     .logo p {
