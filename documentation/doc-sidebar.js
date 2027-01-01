@@ -258,6 +258,40 @@ window.renderDocSidebar = function (mountEl, tree) {
     nav.appendChild(ul);
     mountEl.appendChild(nav);
 
+    // Keep docked desktop sidebars clear of the footer border at the bottom of the page.
+    const sidebarEl = mountEl.classList.contains('doc-sidebar') ? mountEl : mountEl.closest('.doc-sidebar');
+    if (sidebarEl) {
+        const drawerMedia = window.matchMedia('(max-width: 1400px), (orientation: landscape) and (max-height: 500px)');
+        const BASE_TOP = 120;
+        const MIN_TOP = 92;
+        const MARGIN = 20;
+
+        function syncSidebarBounds() {
+            if (drawerMedia.matches) {
+                sidebarEl.style.top = '';
+                sidebarEl.style.maxHeight = '';
+                return;
+            }
+            const footer = document.querySelector('footer');
+            const bottomLimit = footer
+                ? Math.min(window.innerHeight - MARGIN, Math.floor(footer.getBoundingClientRect().top) - MARGIN)
+                : window.innerHeight - MARGIN;
+            const switcher = sidebarEl.querySelector('.doc-sidebar-switcher');
+            const naturalHeight = (switcher ? switcher.offsetHeight : 0) + ul.scrollHeight;
+            let top = BASE_TOP;
+            if (BASE_TOP + naturalHeight > bottomLimit) {
+                top = Math.max(MIN_TOP, bottomLimit - naturalHeight);
+            }
+            sidebarEl.style.top = top + 'px';
+            sidebarEl.style.maxHeight = Math.max(160, bottomLimit - top) + 'px';
+        }
+
+        syncSidebarBounds();
+        window.addEventListener('scroll', syncSidebarBounds, { passive: true });
+        window.addEventListener('resize', syncSidebarBounds, { passive: true });
+        window.addEventListener('load', syncSidebarBounds);
+    }
+
     // Mobile: floating "Contents" button + backdrop that open the drawer.
     const toggleBtn = document.createElement('button');
     toggleBtn.type = 'button';

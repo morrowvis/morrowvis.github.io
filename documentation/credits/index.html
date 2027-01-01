@@ -17,6 +17,19 @@
 <body data-page="credits">
     <div id="navbarMount"></div>
 
+    <section class="about credits-featuring" id="creditsFeaturing">
+        <div class="container">
+            <h2>Featuring</h2>
+            <div class="about-content partners-logos">
+                <a href="https://www.oaab.dev/" target="_blank" rel="noopener noreferrer"><img src="../../images/logos/oaab_logo.png" alt="OAAB" class="logo-small"></a>
+                <a href="https://www.tamriel-rebuilt.org/" target="_blank" rel="noopener noreferrer"><img src="../../images/logos/tamriel_rebuilt.png" alt="Tamriel Rebuilt" class="logo-wide glow-max"></a>
+                <a href="https://www.project-tamriel.com/" target="_blank" rel="noopener noreferrer"><img src="../../images/logos/project_tamriel.png" alt="Project Tamriel" class="logo-wide glow-up"></a>
+                <a href="https://www.nexusmods.com/morrowind/mods/43749" target="_blank" rel="noopener noreferrer"><img src="../../images/logos/lyithdonea.png" alt="Lyithdonea - The Azurian Isles" class="logo-wide"></a>
+                <a href="https://darkelfmodding.com/" target="_blank" rel="noopener noreferrer"><img src="../../images/logos/mms_white.svg" alt="Dark Elf Modding - Morrowind Modding Showcases" class="logo-icon"></a>
+            </div>
+        </div>
+    </section>
+
     <section class="credits-hero">
         <div class="container">
             <h1>Credits</h1>
@@ -55,8 +68,50 @@
     <script src="credits-data.js"></script>
     <script>
         (function () {
+            const CREDITS_PAGES = [
+                {
+                    slug: 'morrowind-exhibition',
+                    name: 'Morrowind Exhibition',
+                    featuring: true,
+                    credits: CREDITS,
+                    specialThanks: SPECIAL_THANKS
+                }
+            ];
+
+            const params = new URLSearchParams(window.location.search);
+            const requestedPage = params.get('page');
+            const activePage = CREDITS_PAGES.find(function (item) {
+                return item.slug === requestedPage;
+            }) || CREDITS_PAGES[0];
+
+            document.title = 'Credits - ' + activePage.name + ' - Morrowvis';
+            document.querySelector('meta[property="og:title"]').content = 'Credits - ' + activePage.name;
+
+            const featuringSection = document.getElementById('creditsFeaturing');
+            if (featuringSection) {
+                featuringSection.hidden = !activePage.featuring;
+            }
+
+            const pageCredits = activePage.credits;
+            const pageThanks = activePage.specialThanks;
+
             const root = document.getElementById('creditsRoot');
             const thanksList = document.getElementById('thanksList');
+            const sidebarMount = document.getElementById('creditsSidebarMount');
+
+            renderDocSidebarSwitcher(
+                sidebarMount,
+                'Page',
+                CREDITS_PAGES.map(function (item) {
+                    return { value: item.slug, label: item.name };
+                }),
+                activePage.slug,
+                function (value) {
+                    const nextParams = new URLSearchParams(window.location.search);
+                    nextParams.set('page', value);
+                    window.location.href = window.location.pathname + '?' + nextParams.toString();
+                }
+            );
 
             // Generic external-link icon, used for any host without its own logo.
             const ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>';
@@ -130,7 +185,7 @@
 
             // Panel order, resolved up front so each one knows its place in the sweep.
             const panelKeys = [];
-            CREDITS.forEach(function (block) {
+            pageCredits.forEach(function (block) {
                 const k = block.group || block.category;
                 if (panelKeys.indexOf(k) === -1) panelKeys.push(k);
             });
@@ -170,7 +225,7 @@
             let currentTopKey = null;
             const sidebarTree = [];
 
-            CREDITS.forEach(function (block) {
+            pageCredits.forEach(function (block) {
                 const topKey = block.group || block.category;
                 if (topKey !== currentTopKey) {
                     currentTopKey = topKey;
@@ -249,9 +304,9 @@
             sidebarTree.push({ label: 'The Elder Scrolls III: Morrowind', id: 'elder-scrolls-iii-morrowind' });
             sidebarTree.push({ label: 'Special Thanks', id: 'special-thanks' });
 
-            renderDocSidebar(document.getElementById('creditsSidebarMount'), sidebarTree);
+            renderDocSidebar(sidebarMount, sidebarTree);
 
-            SPECIAL_THANKS.forEach(function ([name, url]) {
+            pageThanks.forEach(function ([name, url]) {
                 const a = document.createElement('a');
                 a.href = url;
                 a.target = '_blank';
